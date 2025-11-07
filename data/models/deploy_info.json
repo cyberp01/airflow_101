@@ -1,0 +1,7 @@
+{
+  "deployed_at": "2025-11-07 14:19:17.256655",
+  "model_version": "1.0",
+  "model_path": "/opt/airflow/data/models",
+  "status": "deployed",
+  "endpoint": "https://ml-service.com/api/predict"
+}

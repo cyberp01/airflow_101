@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-11-07 14:19:19.644189",
+  "pipeline_status": "completed",
+  "data_metrics": {
+    "features": 4,
+    "total_samples": 150,
+    "species_distribution": {
+      "Iris-setosa": 50,
+      "Iris-virginica": 50,
+      "Iris-versicolor": 50
+    }
+  },
+  "model_metrics": {
+    "accuracy": 0.9,
+    "model_path": "/opt/airflow/data/models",
+    "test_samples": 30,
+    "features_used": [
+      "sepal_length",
+      "sepal_width",
+      "petal_length",
+      "petal_width"
+    ],
+    "training_samples": 120
+  },
+  "deployment_info": {
+    "status": "deployed",
+    "endpoint": "https://ml-service.com/api/predict",
+    "model_path": "/opt/airflow/data/models",
+    "deployed_at": "2025-11-07 14:19:17.256655",
+    "model_version": "1.0"
+  },
+  "overall_status": "success"
+}
